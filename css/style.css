@@ -1,0 +1,4190 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Righteous'; 
+    padding-top: 158px;
+}
+
+.owl-nav {
+    position: absolute;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    top: 30%;
+    right: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 0;
+    direction: ltr;
+}
+
+.owl-nav>div {
+    background: #000;
+    color: #FFF;
+    font-size: 25px;
+    z-index: 100;
+    width: 40px;
+    height: 40px;
+    border-radius: 30px;
+    cursor: pointer;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.owl-nav>div:hover {
+    background: #ED1B24;
+    color: #FFF;
+}
+
+.owl-nav .owl-prev {
+    position: relative;
+    right: 70px;
+    top: 60px;
+}
+
+.owl-nav .owl-next {
+    position: relative;
+    left: 70px;
+    top: 60px;
+}
+
+a,a:hover {
+    text-decoration: none;
+    outline: none;
+}
+
+label {
+    color: #7e7e7e;
+    cursor: pointer;
+}
+
+.btn:focus {
+    box-shadow: none;
+}
+
+.btn:hover {
+    color: unset;
+}
+
+
+.form-control {
+    border-radius: 0;
+    padding: 20px;
+    background-color: transparent;
+    padding-left: 0;
+    font-size: 14px;
+    color:#000;
+}
+
+.form-control::placeholder {
+    color: #7e7e7e;
+}
+
+
+.form-control,
+textarea.form-control {
+    box-shadow: none;
+    border: none;
+    border-bottom: 1px solid #ececec;
+    transition: all 0.5s ease-in-out;
+}
+
+.form-control:focus,
+textarea.form-control:focus {
+    color:#000;
+    border-color: #ED1B24;
+    box-shadow: none;
+     background-color: transparent;
+     padding-left: 10px;
+     color: #000;
+}
+
+textarea.form-control {
+    resize: none;
+    height: 200px;
+}
+
+.section_header {
+    margin-bottom: 50px;
+}
+
+.section_header .section-title {
+    font-size: 30px;
+    color: #000;
+    text-transform: uppercase;
+}
+
+.section_header .header_line {
+    text-align: center;
+}
+
+.section_header .header_line img {
+    width: auto;
+    height: 13px;
+}
+
+
+.modal {
+    z-index:1075;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+    border-radius: 3px;
+    outline: 0;
+    border: 0;
+    box-shadow: none;
+}
+
+.SearchModelContent {
+    background-color: transparent;
+}
+
+.search_box_popup {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.search_box_popup .search_input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #efeeee;
+    border-radius: 0;
+    outline: none;
+    margin-bottom: 0px;
+    -webkit-appearance: none;
+    transition: all 0.5s ease-in-out;
+}
+
+.search_box_popup .search_btn {
+    visibility: hidden;
+    opacity: 0;
+    padding: 7px;
+    background-color: #349F78;
+    color: #FFF;
+    width: 30%;
+    outline: none;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+
+.search_box_popup .search_btn:hover {
+    background-color: #ED1B24;
+}
+
+.Search_Icon {
+    position: absolute;
+    right: 80px;
+    top: 22px;
+    font-size: 20px;
+    color: #349F78;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+
+.breadcrumb {
+    background-color: #FBFBFB;
+    margin-top: 0;
+    border-radius: 0;
+    margin-bottom: 20px;
+  }
+  
+  .breadcrumb li a {
+    color: #C5C5C5;
+    outline: none;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .breadcrumb li a:hover {
+    color: #ED1B24;
+  }
+  
+  .breadcrumb-item.active {
+    font-size: 14px;
+    margin-top: 3px;
+    color: #ED1B24;
+  }
+
+  .breadcrumb-item+.breadcrumb-item::before {
+    color: #C8C8C8;
+  }
+
+  .breadcrumb-item+.breadcrumb-item::before {
+    padding-left: 0;
+    padding-right: .5rem;
+  }
+  .breadcrumb-item+.breadcrumb-item {
+    padding-right: 0;
+    padding-left: .5rem;
+}
+
+
+.Inside_Section_title {
+    margin-bottom: 40px;
+    position: relative;
+  }
+  
+  .Inside_Section_title h2 {
+    margin-bottom: 0;
+    color: #000;
+  }
+  
+  .Inside_Section_title h2::before {
+    display: inline-block;
+    content: "";
+    border-top: 0.2rem solid #000;
+    width: 3rem;
+    margin-right: 1rem;
+    transform: translateY(-0.5rem);
+  }
+
+.simple-pagination ul {
+	margin: 0 0 20px;
+	padding: 0;
+	list-style: none;
+	text-align: center;
+}
+
+.simple-pagination li {
+	display: inline-block;
+	margin-right: 5px;
+}
+
+.simple-pagination li a,
+.simple-pagination li span {
+	color: #666;
+    padding: 5px 10px;
+	text-decoration: none;
+    background-color: #F4F4F4;
+    border-radius: 0px;
+    box-shadow: none;
+    border: 1px solid transparent;
+    outline: none;
+}
+
+.page-link:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.page-link:hover {
+    color: #FFF;
+    background: #ED1B24;
+    border-color: #FFF;
+}
+
+.simple-pagination .current {
+	color: #FFF;
+    background-color:#ED1B24;
+    border-color: transparent;
+}
+
+.simple-pagination .prev.current,
+.simple-pagination .next.current {
+    background: #ED1B24;
+    color: #FFF;
+    border: 1px solid transparent;
+}
+
+.tooltip-inner {
+    max-width: 200px;
+    padding: .25rem .5rem;
+    color: #FFF;
+    text-align: center;
+    background-color: #000;
+    border-radius: .25rem;
+}
+
+.bs-tooltip-auto[x-placement^=bottom] .arrow::before, .bs-tooltip-bottom .arrow::before {
+    bottom: 0;
+    border-width: 0 .4rem .4rem;
+    border-bottom-color: #000;
+}
+
+.formobile {
+    display: none;
+}
+
+.formobile img {
+    margin-right: 5px;
+    height: 15px;
+}
+
+
+
+
+
+
+.headSection {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.headSection .Links {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    padding: 0 20px;
+    background-color: #ED1B24;
+}
+
+.headSection .Links ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.headSection .Links ul li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+
+.headSection .Links ul li a {
+    color:#FFF;
+    font-size: 14px;
+    padding-left: 5px;
+    transition: all 0.2s ease-in-out;
+}
+
+.headSection .Links ul li a i {
+    margin-left: 5px;
+}
+
+.headSection .social {
+    background-color: #000;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+}
+
+.headSection .social  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.headSection .social ul li{
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.headSection .social ul li a {
+    display: flex;
+    color: #FFF;
+    width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: none;
+    background-color: transparent;
+    border-radius: 30px;
+    transition: all 0.2s ease-in-out;
+}
+
+.headSection .social ul li a i {
+    font-size: 16px;
+}
+
+.headSection .social ul li a:hover {
+    background-color:#ED1B24;
+}
+
+.navbar {
+    background-color: #FFF;
+    padding: 5px 0;
+    top: 48px;
+    transition: top 0.5s ease-in-out 0s;
+}
+
+
+.navbar-collapse {
+    justify-content: right;
+}
+
+#navbarContent::-webkit-scrollbar {
+    width: 0px;
+    background-color: transparent;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #C5C5C5;
+    font-size: 15px;
+    padding: 0.7rem 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.navbar-light .navbar-nav .active>.nav-link,
+ .navbar-light .navbar-nav .nav-link.active,
+  .navbar-light .navbar-nav .nav-link.show,
+   .navbar-light .navbar-nav .show>.nav-link {
+    color: #ED1B24;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+    color: #ED1B24;
+}
+
+.navbar-toggler {
+    padding: .25rem .75rem;
+    font-size: 1.25rem;
+    line-height: 1;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+.navbar-light .navbar-toggler-icon {
+    background-image: url('../images/menu-button.svg');
+}
+
+.navbar-light .navbar-toggler {
+    position: fixed;
+    right: 4%;
+    top: 20px;
+    z-index: 1;
+}
+
+.navbar-toggler:focus, .navbar-toggler:hover {
+    box-shadow: none;
+    outline: none;
+}
+
+.navbar-toggler>.close {
+    display:inline-block;
+    color: #000;
+    opacity: 1;
+    text-shadow: none;
+    margin-top: 3px;
+}
+.navbar-toggler.collapsed>.close, 
+.navbar-toggler:not(.collapsed)>.navbar-toggler-icon {
+    display:none;
+}
+
+.close:not(:disabled):not(.disabled):focus, 
+.close:not(:disabled):not(.disabled):hover {
+    opacity: 1;
+}
+
+.navbar-brand {
+    outline: none;
+    text-decoration: none;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.navbar-brand img {
+    width: auto;
+    height: 90px;
+}
+
+.navbar .links {
+    text-align: right;
+    margin-right: 10px;
+    border-left: 1.5px solid #CCCCCC;
+}
+
+.navbar .links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .links ul li {
+    display: inline-block;
+    margin-left: 35px;
+    position: relative;
+}
+
+
+.CartNumber {
+    position: absolute;
+    top: -30%;
+    left: 60%;
+    color: #FFF;
+    text-align: center;
+    background-color: #000;
+    border-radius: 30px;
+}
+
+.CartNumber h5{
+    font-size: 10px;
+    width: 14px;
+    padding: 1px 0;
+	margin: auto;
+}
+
+.navbar .links ul li a {
+    outline: none;
+    text-decoration: none;
+}
+
+.navbar .links ul li img {
+    width: auto;
+    height: 20px;
+}
+
+.dropdown-submenu {
+    position: relative;
+}
+
+.dropdown-submenu>a:after {
+    content: "\f0da";
+    float: right;
+    border: none;
+    font-family: 'FontAwesome';
+    position: absolute;
+    right: 15px;
+    margin-left: .255em;
+    margin-right: 0;
+    transform: rotate(180deg);
+}
+
+.dropdown-menu {
+    left: 0;
+    right: unset;
+    text-align: left;
+    padding: 0;
+    margin: 0;
+    border-radius: 0px;
+    background-color: #000;
+}
+
+.dropdown-toggle::after {
+    margin-left: .255em;
+    margin-right: 0;
+}
+
+.dropdown-submenu>.dropdown-menu {
+    top: 0;
+    left: 100%;
+    margin-top: 0px;
+    margin-left: 0px;
+}
+
+.dropdown-item {
+    padding: 10px 0px;
+    padding-right: 30px;
+    padding-left: 20px;
+    color: #FFF;
+    font-size: 14px;
+    border-radius: 0px;
+    transition: all 0.2s ease-in-out;
+}
+
+
+
+.dropdown-item.active, .dropdown-item:active,
+.dropdown-item:focus, .dropdown-item:hover {
+    background-color: #ED1B24;
+    color: #FFF;
+} 
+
+
+/* Slider */
+.My_Slider .slide {
+    position: relative;
+}
+
+.slick-slider {
+    margin-bottom: 0;
+}
+
+.My_Slider .slide img {
+  width: 100%;
+  height: 535px;
+}
+
+.slick-dots {
+  bottom: 20px;
+  text-align: center;
+}
+.slick-dots li {
+  margin: 0;
+}
+
+.slick-dots li button:before {
+  font-size: 40px;
+  opacity: 1;
+  color: #E2E2E2;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #349F78;
+  opacity: 1;
+}
+
+.contentSlider {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  color: #000;
+  width: 60%;
+  text-align: center;
+  z-index: 3;
+}
+
+.contentSlider h1 {
+  margin-bottom: 20px;
+  font-size: 50px;
+  color:#000;
+  font-weight: 600;
+}
+
+.contentSlider h1 span {
+    font-family: sans-serif;
+    font-weight: 600;
+    color: #349F78;
+}
+
+.contentSlider .stores {
+    display: flex;
+    justify-content: center;
+}
+
+.contentSlider .stores img {
+    margin-left: 20px;
+    width: auto;
+    height: 55px;
+}
+
+
+
+/* NewsLine */
+#NewsLine {
+    padding: 10px 0;
+    direction: ltr;
+    background-color: #349F78;
+  }
+  
+  #NewsLine a {
+    color: #FFF;
+    font-size: 14px;
+  }
+  
+  #NewsLine a:hover {
+    color: #ED1B24;
+  }
+  
+  #NewsLine a span {
+    display: inline-block;
+    margin-top: 5px;
+  }
+  
+  #NewsLine .newsLogo {
+    margin: 0 10px;
+  }
+  
+  #NewsLine .newsLogo img {
+    width: auto;
+    height: 22px;
+  }
+  
+  #NewsLine .title {
+    margin: 5px;
+    margin-top: 3px;
+    border-right: 2px solid #FFF;
+  }
+  
+  #NewsLine .title span {
+    font-size: 22px;
+    color: #FFF;
+  }
+
+/* Conference */
+.registerNow {
+    background-image: url('../images/RegisterBG.png');
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    padding: 30px;
+    color: #FFF;
+    text-align: center;
+    height: 230px;
+}
+
+.registerNow .overlay {
+    background-color: rgb(33, 201, 140, 0.76);
+    padding: 50px 30px;
+    height: auto;
+}
+
+.registerNow h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.registerNow a {
+    background: #349F78;
+    display: inline-block;
+    text-align: center;
+    border: none;
+    padding: 7px;
+    width: 200px;
+    border-radius: 0;
+    color: #FFF;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.registerNow a:hover {
+    background-color: #000;
+}
+
+
+
+.conferenceTime {
+    background-color: #F5F5F5;
+    padding: 30px;
+    text-align: center;
+    height: 230px;
+}
+
+.conferenceTime .date span {
+    font-size: 14px;
+    color: #A7A7A7;
+}
+
+.conferenceTime .date {
+    margin-bottom: 5px;
+}
+
+.conferenceTime .title h5 {
+    font-size: 25px;
+    color: #000;
+    margin-bottom: 0;
+}
+
+
+.timer ul {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 1rem;
+}
+
+.timer li {
+    display: inline-block;
+    font-size: 20px;
+    list-style-type: none;
+    padding: 10px;
+    margin-right: 10px;
+    color: #349F78;
+    width: 120px;
+    text-align: center;
+}
+  
+.timer li span {
+    display: block;
+    font-size: 30px;
+    color: #ED1B24;
+    font-weight: bold;
+}
+
+
+/* Welcome */
+#Welcome {
+    padding: 40px 0;
+}
+
+#Welcome .image {
+    width: 100%;
+    height: 530px;
+    overflow: hidden;
+}
+
+#Welcome .image img {
+    height: 100%;
+    min-width: 100%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+}
+
+#Welcome .title {
+    margin-bottom: 10px;
+}
+
+#Welcome .title span {
+    color: #C5C5C5;
+    font-size: 18px;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+#Welcome .title h3 {
+    color: #231F20;
+    font-size: 30px;
+}
+
+#Welcome .desc {
+    margin-bottom: 30px;
+}
+
+#Welcome .desc p {
+    font-size: 14px;
+    text-align: justify;
+    color: #8F8F8F;
+    line-height: 1.8;
+}
+
+
+#Welcome .Inside_Section_title {
+    margin-bottom: 20px;
+}
+  
+#Welcome .Inside_Section_title h2 {
+    font-size: 25px;
+    color: #349F78;
+}
+
+#Welcome .Inside_Section_title h2::before {
+    border-top: 0.2rem solid #349F78;
+}
+
+
+/* News */
+#News {
+    padding: 60px 0;
+    margin: 40px 0;
+    background-color: #F2F2F2;
+}
+
+#News .viewallBtn {
+    text-align: right;
+}
+
+#News .viewallBtn a {
+    background: #000;
+    display: inline-block;
+    text-align: center;
+    border: none;
+    padding: 7px;
+    width: 140px;
+    border-radius: 0;
+    color: #FFF;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+}
+
+#News .viewallBtn a:hover {
+    background-color: #349F78;
+}
+
+
+.newsItem {
+    width: 100%;
+    margin-bottom: 30px;
+    position: relative;
+    transition: all 0.5s ease-in-out;
+}
+
+
+.newsItem .image {
+    width: 100%;
+    height: 455px;
+    overflow: hidden;
+}
+  .newsItem .image img {
+    height: 100%;
+    min-width: 100%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+  }
+
+
+.newsItem .content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: rgb(255,255,255);
+    background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(0,0,0,0.7091211484593838) 100%);
+}
+
+.newsItem .content .date {
+    margin-bottom: 5px;
+}
+
+.newsItem .content .date span {
+    color: #FFF;
+    font-size: 12px;
+}
+
+.newsItem .content .title {
+    margin-bottom: 5px;
+}
+
+.newsItem .content .title h5 {
+    color: #FFF;
+    font-size: 22px;
+    margin-bottom: 0;
+}
+
+.newsItem .content .desc p {
+    color: #FFF;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+
+
+/* Events */
+#Events {
+    padding: 40px 0;
+}
+
+.eventItem {
+    width: 100%;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #FBFBFB;
+}
+
+.eventItem .image {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.eventItem .image img {
+    height: 100%;
+    min-width: 100%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+}
+
+.eventItem .content .datetime {
+    margin-bottom: 20px;
+}
+
+.eventItem .content .datetime .days {
+    background-color: #000;
+    height: 30px;
+    display: grid;
+}
+
+.eventItem .content .datetime .days i {
+    color: #FFF;
+    font-size: 14px;
+    margin-left: 5px;
+    display: block;
+}
+
+.eventItem .content .datetime .days span {
+    color: #FFF;
+    font-size: 14px;
+    display: block;
+    text-align: right;
+    margin-right: 5px;
+}
+
+.eventItem .content .datetime .time {
+    background-color: #ED1B24;
+    height: 30px;
+    display: grid;
+}
+
+.eventItem .content .datetime .time i {
+    color: #FFF;
+    font-size: 16px;
+    margin-left: 5px;
+    display: block;
+}
+
+.eventItem .content .datetime .time span {
+    color: #FFF;
+    font-size: 14px;
+    display: block;
+    text-align: right;
+    margin-right: 5px;
+}
+
+.eventItem .content .title {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.eventItem .content .title h5 {
+    font-size: 22px;
+    color: #000;
+    margin-bottom: 0;
+}
+
+.eventItem .content .desc {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.eventItem .content .desc p {
+    font-size: 14px;
+    color: #A2A2A2;
+}
+
+
+#Events .viewallBtn {
+    text-align: right;
+}
+
+#Events .viewallBtn a {
+    background: #000;
+    display: inline-block;
+    text-align: center;
+    border: none;
+    padding: 7px;
+    width: 140px;
+    border-radius: 0;
+    color: #FFF;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+}
+
+#Events .viewallBtn a:hover {
+    background-color: #349F78;
+}
+
+
+
+/* Social */
+#Social {
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.socialItem {
+    width: 100%;
+    transition: all 0.5s ease-in-out;
+}
+
+.socialItem:hover .icon img {
+    transform: scale(1.1);
+}
+
+.socialItem .icon img {
+    width: auto;
+    height: 100px;
+    border-radius: 50%;
+    transition: all 0.5s ease-in-out;
+}
+
+.socialItem .image {
+    width: 100%;
+    height: auto;
+}
+
+.socialItem .image img {
+    width: 100%;
+    height: 100%;
+}
+
+
+
+
+
+
+/* Footer */
+.footer {
+    padding-top: 40px;
+    background-color: #000;
+  }
+  
+  .title-widget {
+    color:#349F78;
+    font-size: 18px;
+    position: relative;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+
+  .title-widget::before {
+    display: inline-block;
+    content: "";
+    border-top: 0.2rem solid #349F78;
+    width: 2rem;
+    margin-right: 0.5rem;
+    transform: translateY(-0.3rem);
+}
+  
+  .widget_nav_menu .footerTitle {
+    width: auto;
+    height: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .widget_nav_menu .linksList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .widget_nav_menu .linksList li {
+    font-size: 14px;
+  position: relative;
+    margin-bottom: 10px;
+    width:100%;
+    color:#FFF;
+  }
+  
+  .widget_nav_menu .linksList li a {
+    color: #FFF;
+    font-weight: lighter;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .widget_nav_menu .linksList li a:hover {
+    padding-left: 10px;
+    border-left: 3px solid  #349F78;
+    color: #349F78;
+  }
+  
+  
+  .widget_nav_menu .linksList .Links ul li {
+    color:#000;
+    display: inline-block;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .widget_nav_menu .linksList .Links ul li:last-of-type {
+    margin-bottom: 0;
+  }
+  
+  .widget_nav_menu .linksList .Links ul li div {
+    color: #FFF;
+    font-size: 14px;
+  }
+
+  .widget_nav_menu .linksList .Links ul li div i {
+    margin-right: 5px;
+  }
+  
+  .widget_nav_menu hr {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    background-color: #D2D2D2;
+  }
+  
+  .footer-bottom {
+    width: 100%;
+    border-top: 1px solid #262626;
+  }
+  
+  .language {
+    color: #FFF;
+    padding: 10px 0;
+  }
+  
+  .copyright {
+    color: #FFF;
+    text-align: right;
+    padding: 10px 0;
+  }
+  
+  .copyright img {
+    height: auto;
+    width: 50px;
+  }
+  
+  .copyright p, .language p {
+    font-size: 14px;
+    margin-bottom: 0;
+  }
+  
+  .SocialList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .newsteller span {
+    font-size: 14px;
+    color: #FFF;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+  
+  .newsteller .email-box  {
+    position: relative;
+    width: 100%;
+  }
+  
+  .newsteller .email-box .subscribeInp {
+    border-radius: 0;
+    border: 1px solid #CFCFCF;
+    color: #FFF;
+    background-color: transparent;
+    padding: 20px;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .newsteller .email-box .subscribeInp:focus {
+    box-shadow: none;
+    border-color: #FFF;
+  }
+  
+  .newsteller .subscribeButton {
+    margin: 15px 0;
+  }
+  
+  .newsteller .subscribeButton button {
+    background-color: #349F78;
+    color: #FFF;
+    border-radius: 0;
+    width: 50%;
+    padding: 7px;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .newsteller .subscribeButton button:hover {
+    background-color:#ED1B24;
+  }
+  
+  .DownloadApp {
+    font-size: 14px;
+    color: #FFF;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+  
+  .widget_nav_menu .app-store, 
+  .widget_nav_menu .google-play {
+    width: auto;
+    height: 40px;
+    margin-bottom: 10px;
+  }
+  
+  .socialFooter  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .socialFooter ul li{
+    display: inline-block;
+    margin-right: 5px;
+  }
+  
+  .socialFooter ul li a {
+    display: flex;
+    color: #FFF;
+    width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 30px;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .socialFooter ul li a i {
+    font-size: 16px;
+  }
+  
+  .socialFooter ul li a:hover {
+    background-color: #349F78;
+    color: #FFF;
+  }
+  
+
+
+/*Scroll To Top */
+.scroll_top {
+	width: 40px;
+	height: 40px;
+	color: #FFF;
+	background-color: #ED1B24;
+	text-align: center;
+	position: fixed;
+	left: 0px;
+	bottom: 50px;
+    opacity: 0;
+    visibility: hidden;
+	cursor: pointer;
+    border-radius: 0px;
+    z-index: 999;
+    transition: all 0.5s ease-in-out;
+}
+
+.scroll_top i{
+	position: absolute;
+	top: 10px;
+    left: 13px;
+    font-size: 22px;
+    transition: all 0.2s ease-in-out;
+}
+
+.scroll_top:hover{
+    background-color:#000;
+}
+
+
+
+/* NewsPage */
+#NewsPage {
+    padding: 40px 0;
+}
+
+
+/* NewsDetailsPage */
+#NewsDetailsPage {
+    padding: 40px 0;
+}
+
+
+#NewsDetailsPage .imageDetails {
+    width: 100%;
+    height: 513px;
+    overflow: hidden;
+}
+
+#NewsDetailsPage .imageDetails img {
+    height: 100%;
+    min-width: 100%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+}
+
+#NewsDetailsPage .contentDetials .date {
+    margin-bottom: 5px;
+}
+
+#NewsDetailsPage .contentDetials .date span {
+    color: #A8A8A8;
+    font-size: 14px;
+}
+
+#NewsDetailsPage .contentDetials .title {
+    margin-bottom: 5px;
+}
+
+#NewsDetailsPage .contentDetials .title h4 {
+    color: #000000;
+    font-size: 32px;
+    margin-bottom: 0;
+}
+
+#NewsDetailsPage .contentDetials .desc p {
+    color: #A8A8A8;
+    font-size: 14px;
+}
+
+
+#NewsDetailsPage .related {
+    margin-top: 30px;
+}
+
+
+/* EventsPage */
+#EventsPage {
+    padding: 40px 0;
+}
+
+
+/* EventDetailsPage */
+#EventDetailsPage {
+    padding: 40px 0;
+}
+
+#EventDetailsPage .imageDetails {
+    width: 100%;
+    height: 513px;
+    overflow: hidden;
+}
+
+#EventDetailsPage .imageDetails img {
+    height: 100%;
+    min-width: 100%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+}
+
+#EventDetailsPage .contentDetials .datetime {
+    margin-bottom: 20px;
+}
+
+#EventDetailsPage .contentDetials .datetime .days {
+    background-color: #000;
+    height: 30px;
+    display: grid;
+}
+
+#EventDetailsPage .contentDetials .datetime .days i {
+    color: #FFF;
+    font-size: 14px;
+    margin-left: 5px;
+    display: block;
+}
+
+#EventDetailsPage .contentDetials .datetime .days span {
+    color: #FFF;
+    font-size: 14px;
+    display: block;
+    text-align: right;
+    margin-right: 5px;
+}
+
+#EventDetailsPage .contentDetials .datetime .time {
+    background-color: #ED1B24;
+    height: 30px;
+    display: grid;
+}
+
+#EventDetailsPage .contentDetials .datetime .time i {
+    color: #FFF;
+    font-size: 16px;
+    margin-left: 5px;
+    display: block;
+}
+
+#EventDetailsPage .contentDetials .datetime .time span {
+    color: #FFF;
+    font-size: 14px;
+    display: block;
+    text-align: right;
+    margin-right: 5px;
+}
+
+#EventDetailsPage .contentDetials .title {
+    margin-bottom: 10px;
+}
+
+#EventDetailsPage .contentDetials .title h5 {
+    font-size: 22px;
+    color: #000;
+    margin-bottom: 0;
+}
+
+#EventDetailsPage .contentDetials .desc {
+    margin-bottom: 10px;
+}
+
+#EventDetailsPage .contentDetials .desc p {
+    font-size: 14px;
+    color: #A8A8A8;
+}
+
+
+
+
+
+
+
+
+/* MembersPage */
+#MembersPage {
+    padding: 40px 0;
+}
+
+
+.memberItem {
+    width: 100%;
+    margin-bottom: 30px;
+    text-align: center;
+    position: relative;
+    transition: all 0.5s ease-in-out;
+}
+
+.memberItem .image {
+    width: 100%;
+    height: 455px;
+    overflow: hidden;
+}
+
+.memberItem .image img {
+    height: 100%;
+    min-width: 100%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+}
+
+.memberItem .content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: rgb(255,255,255);
+    background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(0,0,0,0.7091211484593838) 100%);
+}
+
+.memberItem .content .title {
+    margin-bottom: 5px;
+}
+
+.memberItem .content .title h5 {
+    color: #FFF;
+    font-size: 22px;
+    margin-bottom: 0;
+}
+
+.memberItem .content .position p {
+    color: #E1E1E1;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+
+
+.memberItem .content .social  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.memberItem .content .social ul li{
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.memberItem .content .social ul li a {
+    display: flex;
+    color: #FFF;
+    width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: none;
+    background-color: transparent;
+    border-radius: 30px;
+    transition: all 0.2s ease-in-out;
+}
+
+.memberItem .content .social ul li a i {
+    font-size: 16px;
+}
+
+.memberItem .content .social ul li a:hover {
+    background-color:#ED1B24;
+}
+
+
+
+
+
+/* MembersDetailsPage */
+#MembersDetailsPage {
+    padding: 40px 0;
+}
+
+#MembersDetailsPage .imageDetails {
+    width: 100%;
+    height: 513px;
+    overflow: hidden;
+}
+
+#MembersDetailsPage .imageDetails img {
+    height: 100%;
+    min-width: 100%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+}
+
+#MembersDetailsPage .contentDetials .title {
+    margin-bottom: 5px;
+}
+
+#MembersDetailsPage .contentDetials .title h4 {
+    color: #000000;
+    font-size: 32px;
+    margin-bottom: 0;
+}
+
+#MembersDetailsPage .contentDetials .desc p {
+    color: #A8A8A8;
+    font-size: 14px;
+}
+
+
+
+
+
+/* Login */
+#Login {
+    padding: 40px 0;
+}
+
+#Login .Form {
+    background-color: #FBFBFB;
+    padding: 40px;
+    width: 100%;
+    height: 400px;
+    position: relative;
+}
+
+#Login .Inside_Section_title {
+    text-align: left;
+}
+
+#Login .Inside_Section_title h2 {
+    font-size: 24px;
+}
+
+#Login .Inside_Section_title h2::before {
+    width: 2.5rem;
+    transform: translateY(-0.3rem);
+}
+
+
+#Login .Form .loginButton {
+    margin-top: 30px;
+}
+
+#Login .Form .loginButton a {
+    background: #349F78;
+    display: inline-block;
+    text-align: center;
+    border: none;
+    padding: 7px;
+    width: 100%;
+    border-radius: 0;
+    color: #FFF;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+}
+
+#Login .Form .loginButton a:hover {
+    background-color: #000;
+}
+
+#Login .Form .UserIcon {
+    position: absolute;
+    top: 45%;
+    right: -26px;
+    z-index: 1;
+    background-color: #F9F9F9;
+    box-shadow: 1px 1px 8px #000000a8;
+    border-radius: 30px;
+    padding: 13px 18px;
+}
+
+#Login .Form .UserIcon i {
+    font-size: 24px;
+    color:#000;
+}
+
+#Login .Form .MyLabel {
+    display: block;
+    position: relative;
+    pointer-events: auto;
+    padding-left: 30px;
+    left: 0;
+    cursor: pointer;
+    font-size: 16px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    opacity: 1;
+    color: #212121;
+}
+
+#Login .Form .MyLabel a {
+    text-decoration: none;
+    outline: none;
+    color: #000;
+}
+
+#Login .Form .MyLabel input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+  }
+  
+#Login .Form .MyLabel .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 20px;
+    width: 20px;
+    border-radius: 0;
+    background-color: #FFF;
+    border: 1px solid #ececec;
+}
+  
+  
+  #Login .Form .MyLabel input:checked ~ .checkmark {
+    background-color: #000;
+    border-color: #000;
+  }
+  
+  #Login .Form .MyLabel .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+  }
+  
+  #Login .Form .MyLabel input:checked ~ .checkmark:after {
+    display: block;
+  }
+  
+  #Login .Form .MyLabel .checkmark:after {
+    left: 6px;
+    top: 1px;
+    width: 7px;
+    height: 14px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+  }
+
+  #Login .Form .ForgotPass {
+      text-align: right;
+  }
+
+  #Login .Form .ForgotPass label:hover {
+      color: #000;
+  }
+
+
+#Login .createAccont {
+    background-color: #000;
+    padding: 40px;
+    width: 100%;
+    height: 400px;
+    text-align: center;
+}
+
+#Login .createAccont .Inside_Section_title h2 {
+    color: #FFF;
+}
+
+#Login .createAccont .Inside_Section_title h2::before {
+    border-top: 0.2rem solid #FFF;
+}
+
+#Login .createAccont p {
+    color: #F9F9F9;
+    width: 80%;
+    font-size: 16px;
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+#Login .createAccont .CreateAccountBtn {
+    text-align: center;
+}
+
+#Login .createAccont .CreateAccountBtn a {
+    background: transparent;
+    display: inline-block;
+    text-align: center;
+    border: 1px solid #ed1b24;
+    padding: 7px;
+    width: 200px;
+    border-radius: 0;
+    color: #ed1b24;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+}
+
+
+#Login .createAccont .CreateAccountBtn a i {
+    margin-left: 10px;
+    font-size: 16px;
+}
+
+#Login .createAccont .CreateAccountBtn a:hover {
+    background-color: #ed1b24;
+    color: #FFF;
+}
+
+
+
+
+
+/* Register */
+#Register {
+    padding: 40px 0;
+}
+
+#Register .content {
+    padding: 20px;
+    background-color: #F8F8F8;
+}
+
+#Register .Form {
+    background-color: #FCFCFC;
+    border: 1px solid #F6F6F6;
+    padding: 40px;
+    width: 100%;
+}
+
+#Register .Form .MyLabel {
+    display: block;
+    position: relative;
+    pointer-events: auto;
+    padding-left: 30px;
+    left: 0;
+    cursor: pointer;
+    font-size: 16px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    opacity: 1;
+    color: #9D9D9D;
+}
+
+#Register .Form .MyLabel a {
+    text-decoration: none;
+    outline: none;
+    color: #000;
+}
+
+#Register .Form .MyLabel input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+  }
+  
+#Register .Form .MyLabel .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 20px;
+    width: 20px;
+    border-radius: 3px;
+    background-color: #FFF;
+    border: 1px solid #ececec;
+}
+  
+  
+  #Register .Form .MyLabel input:checked ~ .checkmark {
+    background-color: #000;
+    border-color: #000;
+  }
+  
+  #Register .Form .MyLabel .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+  }
+  
+  #Register .Form .MyLabel input:checked ~ .checkmark:after {
+    display: block;
+  }
+  
+  #Register .Form .MyLabel .checkmark:after {
+    left: 6px;
+    top: 1px;
+    width: 7px;
+    height: 14px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+  }
+
+  #Register .Form .RegisterButton {
+      margin-top: 30px;
+  }
+
+  #Register .Form .RegisterButton a {
+    background: #349F78;
+    display: inline-block;
+    text-align: center;
+    border: none;
+    padding: 7px;
+    width: 100%;
+    border-radius: 0;
+    color: #FFF;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+}
+
+#Register .Form .RegisterButton a:hover {
+    background-color: #000;
+}
+
+
+
+
+
+/* EditProfile */
+#EditProfile {
+    padding: 40px 0;
+}
+
+#EditProfile .content {
+    padding: 20px;
+    background-color: #F8F8F8;
+}
+
+#EditProfile .Form {
+    background-color: #FCFCFC;
+    border: 1px solid #F6F6F6;
+    padding: 40px;
+    width: 100%;
+}
+
+
+  #EditProfile .Form .SaveButton {
+      margin-top: 30px;
+  }
+
+  #EditProfile .Form .SaveButton a {
+    background: #349F78;
+    display: inline-block;
+    text-align: center;
+    border: none;
+    padding: 7px;
+    width: 100%;
+    border-radius: 0;
+    color: #FFF;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+}
+
+#EditProfile .Form .SaveButton a:hover {
+    background-color: #000;
+}
+
+
+
+
+
+
+/* AboutPage */
+#AboutPage {
+    padding: 40px 0;
+}
+
+#AboutPage .image {
+    width: 100%;
+    height: 530px;
+    overflow: hidden;
+}
+
+#AboutPage .image img {
+    height: 100%;
+    min-width: 100%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+}
+
+#AboutPage .title span {
+    color: #C5C5C5;
+    font-size: 18px;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+#AboutPage .title h3 {
+    color: #231F20;
+    font-size: 30px;
+}
+
+#AboutPage .desc {
+    margin-top: 30px;
+}
+
+#AboutPage .desc p {
+    font-size: 14px;
+    text-align: justify;
+    color: #8F8F8F;
+    line-height: 1.8;
+}
+
+
+#AboutPage .Inside_Section_title {
+    margin-bottom: 20px;
+}
+  
+#AboutPage .Inside_Section_title h2 {
+    font-size: 25px;
+    color: #349F78;
+}
+
+#AboutPage .Inside_Section_title h2::before {
+    border-top: 0.2rem solid #349F78;
+}
+
+
+
+/* ContactPage */
+#ContactPage {
+    padding: 40px 0;
+}
+
+#ContactPage .Framecontent {
+    padding: 20px;
+    background-color: #F8F8F8;
+    margin-bottom: 30px;
+}
+
+#ContactPage iframe {
+    width: 100%;
+    height: 350px;
+}
+
+
+#ContactPage .getintouch h5 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000;
+    text-transform: uppercase;
+  }
+  
+  #ContactPage .content {
+    margin: 30px 0;
+    width: 70%;
+    margin-bottom: 20px;
+  }
+  
+  #ContactPage .content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  #ContactPage .content ul li {
+    display: block;
+    margin-bottom: 10px;
+  }
+  
+  #ContactPage .content ul li i {
+    float: left;
+    font-size: 16px;
+    color: #8D8D8D;
+  }
+  
+  #ContactPage .content ul li .phone, 
+  #ContactPage .content ul li .mail, 
+  #ContactPage .content ul li .map {
+    margin-left: 30px;
+    font-size: 14px;
+    color: #8D8D8D;
+  }
+  
+
+  #ContactPage .contentForm {
+    padding: 20px;
+    background-color: #F8F8F8;
+}
+
+#ContactPage .Form {
+    background-color: #FCFCFC;
+    border: 1px solid #F6F6F6;
+    padding: 40px;
+    width: 100%;
+}
+
+#ContactPage .Form .socialMedia {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#ContactPage .Form .socialMedia  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#ContactPage .Form .socialMedia ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+#ContactPage .Form .socialMedia ul li:last-of-type {
+    margin-right: 0;
+}
+
+#ContactPage .Form .socialMedia ul li a {
+    display: flex;
+    color: #FFF;
+    width: 35px;
+    height: 35px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 30px;
+    background-color: #000;
+    transition: all 0.2s ease-in-out;
+}
+
+#ContactPage .Form .socialMedia ul li a i {
+    font-size: 20px;
+}
+
+#ContactPage .Form .socialMedia ul li a:hover {
+    background-color:#349F78;
+    transform: scale(1.1);
+}
+
+
+#ContactPage .Form .SendButton a {
+    background: #349F78;
+    display: inline-block;
+    text-align: center;
+    border: none;
+    padding: 7px;
+    width: 100%;
+    border-radius: 0;
+    color: #FFF;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+}
+
+#ContactPage .Form .SendButton a:hover {
+    background-color: #000;
+}
+
+
+
+
+
+
+
+
+/********************/
+/* MyAccount Page */
+/*******************/
+#MyAccount {
+    margin: 40px 0;
+}
+
+.leftBar .Links {
+    background-color: #EFEFEF;
+    overflow: hidden;
+    min-height: 510px;
+}
+
+.leftBar .Links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.leftBar .Links ul li {
+    position: relative;
+    width: 100%;
+}
+
+.leftBar .Links ul li a {
+    display: block;
+    text-decoration: none;
+    outline: none;
+    color: #4E4E4E;
+    padding: 20px;
+    border-bottom: 1px solid #DDD;
+    transition: all 0.2s ease-in-out;
+}
+
+
+.leftBar .Links ul li a.active,
+.leftBar .Links ul li a:hover {
+    color: #349F78;
+    border-left: 4px solid #349F78;
+}
+
+.leftBar .Links ul li a i {
+    font-size: 16px;
+    margin-right: 5px;
+}
+
+.leftBar .Links ul li a i.fa-angle-right {
+    position: absolute;
+    right: 10px;
+    top: 22px;
+}
+
+.leftBar .Links ul li .LogOutButton {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.leftBar .Links ul li .LogOutButton button {
+    width: 120px;
+    border: none;
+    background-color: #ED1B24;
+    color: #FFF;
+    padding: 7px;
+    border-radius: 0;
+    box-shadow: none;
+    outline: none;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+}
+
+.leftBar .Links ul li .LogOutButton button:hover {
+    background-color: #000;
+}
+
+#MyAccount .mainContent {
+    padding: 20px;
+    background-color: #F8F8F8;
+}
+
+#MyAccount .Content {
+    background-color: #FCFCFC;
+    border: 1px solid #F6F6F6;
+    padding: 40px;
+    width: 100%;
+    min-height: 510px;
+}
+
+#MyAccount .Form .SaveButton {
+    text-align: right;
+}
+
+#MyAccount .Form .SaveButton a {
+    background: #349F78;
+    display: inline-block;
+    text-align: center;
+    border: none;
+    padding: 7px;
+    width: 200px;
+    border-radius: 0;
+    color: #FFF;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+}
+
+#MyAccount .Form .SaveButton a:hover {
+    background-color: #000;
+}
+
+#MyAccount .row .col-lg-3,
+#MyAccount .row .col-lg-9,
+#MyAccount .row .col-12 {
+    padding-right: 0;
+    padding-left: 0;
+}
+
+#MyAccount .Auction {
+    height: 322px;
+    background-color: #F3F3F3;
+}
+
+#MyAccount .Auction:hover {
+    box-shadow: 3px 5px 10px #DDD;
+    background-color: #FFF;
+}
+
+#MyAccount .Auction .title,#MyAccount .Auction .auctionIcon {
+    margin: 10px 0;
+}
+
+#MyAccount .Auction .auctionIcon,#MyAccount .Auction .BidNow {
+    margin-right: 10px;
+}
+
+#MyAccount .Auction .title,#MyAccount .Auction .price,#MyAccount .Auction .latestBid {
+    margin-left: 10px;
+}
+
+
+#MyAccount .Auction .title h5 {
+    color: #000;
+}
+
+#MyAccount .Auction .latestBid {
+    margin-top: 5px;
+    padding-bottom: 10px;
+}
+
+#MyAccount .Auction .latestBid span {
+    color: #6A6A6A;
+    font-size: 14px;
+}
+
+
+.PaymentContent {
+    background-color: #FFF;
+    box-shadow: 1px 3px 10px #DDD;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 0;
+    transition: all 0.2s ease-in-out;
+}
+
+.PaymentContent .date {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.PaymentContent .date span {
+    color: #000;
+    font-size: 14px;
+}
+
+.PaymentContent .Payment_invoise {
+    text-align: right;
+}
+
+.PaymentContent .Payment_invoise a {
+    color: #349F78;
+    font-size: 16px;
+    transition: all 0.2s ease-in-out;
+}
+
+.PaymentContent .Payment_invoise a i {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+.PaymentContent .desc {
+    width: 90%;
+    margin-top: 10px;
+}
+
+.PaymentContent .desc p {
+    font-size: 16px;
+    color: #000;
+    margin-bottom: 0;
+}
+
+.PaymentContent .desc p span {
+    color: #349F78;
+}
+
+.PaymentContent .PaymentButton {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.PaymentContent .PaymentButton a {
+    padding: 7px 35px;
+    background-color: #349F78;
+    text-decoration: none;
+    outline: none;
+    border-radius: 0;
+    color: #FFF;
+    transition: all 0.2s ease-in-out;
+}
+
+.PaymentContent .PaymentButton a:hover {
+    background-color: #000;
+}
+
+
+#MyAccount .table thead {
+    background-color: #349F78;
+}
+
+#MyAccount .table td, 
+#MyAccount .table th {
+    text-align: left;
+    font-size: 14px;
+    font-weight: 400;
+    border: 0;
+    margin-bottom: 0;
+    padding: 0.75rem 0.54rem;
+    vertical-align: middle;
+}
+
+#MyAccount .table th {
+    color: #FFF;
+}
+
+#MyAccount .table td {
+    color: #7e7e7e;
+}
+
+#MyAccount .table td img {
+    width: auto;
+    height: 35px;
+}
+
+#MyAccount .table-striped tbody tr:nth-of-type(odd) {
+    background-color: #FFF;
+}
+
+
+#MyAccount .Qualification_Url {
+    width: 120px;
+    margin-bottom: 40px;
+    position: relative;
+    text-align: center;
+}
+
+#MyAccount .Qualification_Url .Edit_icon i {
+    position: absolute;
+    top: 2%;
+    right: 7%;
+    color: #FFF;
+    text-align: center;
+    font-size: 10px;
+    margin: auto;
+    border: 1px solid #4C80DB;
+    border-radius: 150px;
+    padding: 5px;
+    background: #4C80DB;
+}
+
+#MyAccount .Qualification_Url .Edit_icon img {
+    width: 100%;
+    height: 120px;
+    border-radius: 0;
+}
+#MyAccount .Qualification_Url .Edit_icon .upload-box {
+    display: inline-block;
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+#MyAccount .Qualification_Url span {
+    display: block;
+    color: #9D9D9D;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+
+#MyAccount .nice-select {
+    float: none;
+    border-radius: 0;
+    height: 40px;
+    line-height: 38px;
+    border: none;
+    padding-left: 0;
+    padding-right: 0;
+    background-color: transparent !important;
+    border: none;
+    border-bottom: 1px solid #ececec;
+  }
+
+  #MyAccount .nice-select:hover {
+    border-color: #ed1b24 !important;
+}
+  
+    #MyAccount .nice-select .list {
+    left: 0;
+    right: unset;
+    bottom: unset;
+    top: 100%;
+    border-radius: 0;
+    width: 100%;
+  }
+  
+  #MyAccount .nice-select .option {
+    text-align: left;
+    color: #000 !important;
+    font-weight: 300 !important;
+    display: block !important;
+    margin-right: 0 !important;
+  }
+
+  #MyAccount .nice-select .current {
+    color: #8d8d8d;
+  }
+  
+  #MyAccount .nice-select:active,
+  #MyAccount .nice-select.open,
+  #MyAccount .nice-select:focus {
+    background-color: #FFF;
+  }
+  
+  #MyAccount .nice-select .option:hover,
+  #MyAccount .nice-select .option.focus,
+  #MyAccount .nice-select .option.selected.focus {
+    background-color: #349F78 !important;
+    color: #fff !important;
+  }
+  
+  #MyAccount .nice-select:hover {
+    border-color: #000;
+  }
+  
+  #MyAccount .nice-select:after {
+    right: 12px;
+    left: unset;
+  }
+
+/***********************/
+
+
+/***********************/
+/* new update 2/1/2024 */
+/**********************/
+#ConferencePage {
+    padding: 40px 0;
+}
+
+
+.conferenceItem {
+    width: 100%;
+    margin-bottom: 30px;
+    position: relative;
+    transition: all 0.5s ease-in-out;
+}
+
+
+.conferenceItem .image {
+    width: 100%;
+    height: 455px;
+    overflow: hidden;
+}
+  .conferenceItem .image img {
+    height: 100%;
+    min-width: 100%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+  }
+
+
+.conferenceItem .content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: rgb(255,255,255);
+    background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(0,0,0,0.7091211484593838) 100%);
+}
+
+.conferenceItem .content .date {
+    margin-bottom: 5px;
+}
+
+.conferenceItem .content .date span {
+    color: #FFF;
+    font-size: 12px;
+}
+
+.conferenceItem .content .title {
+    margin-bottom: 10px;
+}
+
+.conferenceItem .content .title h5 {
+    color: #FFF;
+    font-size: 22px;
+    margin-bottom: 0;
+}
+
+#ConferencePage .timer {
+    background-color: #FFF;
+}
+
+#ConferencePage .timer ul {
+    margin-bottom: 0;
+}
+
+#ConferencePage .timer li {
+    font-size: 14px;
+    margin-right: 5px;
+    width: 65px;
+}
+
+#ConferencePage .timer li span {
+    font-size: 16px;
+}
+
+
+
+#ConferenceDetailsPage {
+    padding: 40px 0;
+}
+
+#ConferenceDetailsPage .imageDetails {
+    width: 100%;
+    height: 513px;
+    overflow: hidden;
+}
+
+#ConferenceDetailsPage .imageDetails img {
+    height: 100%;
+    min-width: 100%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+}
+
+#ConferenceDetailsPage .contentDetials .date {
+    margin-bottom: 5px;
+}
+
+#ConferenceDetailsPage .contentDetials .date span {
+    color: #A8A8A8;
+    font-size: 14px;
+}
+
+#ConferenceDetailsPage .contentDetials .title {
+    margin-bottom: 5px;
+}
+
+#ConferenceDetailsPage .contentDetials .title h4 {
+    color: #000000;
+    font-size: 28px;
+    margin-bottom: 0;
+}
+
+#ConferenceDetailsPage .contentDetials .desc {
+    margin-bottom: 10px;
+}
+
+#ConferenceDetailsPage .contentDetials .desc p {
+    font-size: 14px;
+    color: #A8A8A8;
+}
+
+
+
+
+
+
+/**********************************/
+#multistepsform {
+    width: 100%;
+    margin: 40px auto;
+    text-align: center;
+    position: relative;
+}
+#multistepsform fieldset {
+    padding: 30px;
+    background-color: #FCFCFC;
+    border: 1px solid #e9e9e9;
+    box-sizing: border-box;
+    width: 100%;
+    position: relative;
+}
+  #multistepsform fieldset:not(:first-of-type) {
+    display: none;
+  }
+
+  #multistepsform .action-button {
+    width: 100px;
+    background: #ED1B24;
+    color: #fff;
+    transition: 150ms;
+    border: 0 none;
+    border-radius: 0px;
+    cursor: pointer;
+    padding: 7px;
+    margin: 10px 5px;
+  }
+  #multistepsform .action-button:hover,
+  #multistepsform .action-button:focus {
+    color: #fff;
+    background-color: #349F78;
+  }
+  #multistepsform .fs-title {
+    font-size: 15px;
+    text-transform: uppercase;
+    color: #2c3e50;
+    margin-bottom: 10px;
+  }
+  #multistepsform .fs-subtitle {
+    font-weight: normal;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+  }
+  #multistepsform #progressbar {
+    margin-bottom: 30px;
+    overflow: hidden;
+    counter-reset: step;
+  }
+  #multistepsform #progressbar li {
+    list-style-type: none;
+    color: #e1e1e1;
+    text-transform: uppercase;
+    font-size: 16px;
+    width: 33.33%;
+    float: left;
+    position: relative;
+}
+#multistepsform #progressbar li:before {
+    content: counter(step);
+    counter-increment: step;
+    width: 40px;
+    line-height: 40px;
+    display: block;
+    font-size: 20px;
+    color: #fff;
+    background: #e1e1e1;
+    border-radius: 3px;
+    margin: 0px auto 5px auto;
+}
+  #multistepsform #progressbar li:after {
+    content: "";
+    width: 100%;
+    height: 1px;
+    background: #e1e1e1;
+    position: absolute;
+    left: -50%;
+    top: 20px;
+    z-index: -1;
+  }
+  #multistepsform #progressbar li:first-child:after {
+    content: none;
+  }
+  #multistepsform #progressbar li.active {
+    color: #ED1B24;
+  }
+  #multistepsform #progressbar li.active:before, 
+  #multistepsform #progressbar li.active:after {
+    background: #ED1B24;
+    color: white;
+  }
+
+  #Register .MyLabel {
+    display: block;
+    position: relative;
+    pointer-events: auto;
+    padding-left: 30px;
+    left: 0;
+    cursor: pointer;
+    font-size: 16px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    opacity: 1;
+    color: #9D9D9D;
+    text-align: left;
+}
+
+#Register .MyLabel a {
+    text-decoration: none;
+    outline: none;
+    color: #000;
+}
+
+#Register .MyLabel input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+  }
+  
+  #Register .MyLabel .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 20px;
+    width: 20px;
+    border-radius: 3px;
+    background-color: #FFF;
+    border: 1px solid #ececec;
+}
+  
+  
+#Register .MyLabel input:checked ~ .checkmark {
+    background-color: #000;
+    border-color: #000;
+  }
+  
+  #Register .MyLabel .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+  }
+  
+  #Register .MyLabel input:checked ~ .checkmark:after {
+    display: block;
+  }
+  
+  #Register .MyLabel .checkmark:after {
+    left: 6px;
+    top: 1px;
+    width: 7px;
+    height: 14px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+  }
+
+
+
+  #Register .nice-select {
+    float: none;
+    border-radius: 0;
+    height: 40px;
+    line-height: 38px;
+    border: none;
+    padding-left: 0;
+    padding-right: 0;
+    background-color: transparent !important;
+    border: none;
+    border-bottom: 1px solid #ececec;
+  }
+
+  #Register .nice-select:hover {
+    border-color: #ed1b24 !important;
+}
+  
+    #Register .nice-select .list {
+    left: 0;
+    right: unset;
+    bottom: unset;
+    top: 100%;
+    border-radius: 0;
+    width: 100%;
+  }
+  
+  #Register .nice-select .option {
+    text-align: left;
+    color: #000 !important;
+    font-weight: 300 !important;
+    display: block !important;
+    margin-right: 0 !important;
+  }
+
+  #Register .nice-select .current {
+    color: #8d8d8d;
+  }
+  
+  #Register .nice-select:active,
+  #Register .nice-select.open,
+  #Register .nice-select:focus {
+    background-color: #FFF;
+  }
+  
+  #Register .nice-select .option:hover,
+  #Register .nice-select .option.focus,
+  #Register .nice-select .option.selected.focus {
+    background-color: #349F78 !important;
+    color: #fff !important;
+  }
+  
+  #Register .nice-select:hover {
+    border-color: #000;
+  }
+  
+  #Register .nice-select:after {
+    right: 12px;
+    left: unset;
+  }
+
+
+.Photo_Url {
+    width: 120px;
+    margin: auto;
+    margin-bottom: 40px;
+    position: relative;
+    text-align: center;
+}
+
+.Photo_Url .Edit_icon i {
+    position: absolute;
+    top: 2%;
+    right: 7%;
+    color: #FFF;
+    text-align: center;
+    font-size: 10px;
+    margin: auto;
+    border: 1px solid #4C80DB;
+    border-radius: 150px;
+    padding: 5px;
+    background: #4C80DB;
+}
+
+.Photo_Url .Edit_icon img {
+    width: 100%;
+    height: 120px;
+    border-radius: 0;
+}
+.Photo_Url .Edit_icon .upload-box {
+    display: inline-block;
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.Photo_Url span {
+    display: block;
+    color: #9D9D9D;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+
+#Register .table thead {
+    background-color: #349F78;
+}
+
+#Register .table td, 
+#Register .table th {
+    text-align: left;
+    font-size: 14px;
+    font-weight: 400;
+    border: 0;
+    margin-bottom: 0;
+    padding: 0.75rem 0.54rem;
+    vertical-align: middle;
+}
+
+#Register .table th {
+    color: #FFF;
+}
+
+#Register .table td {
+    color: #7e7e7e;
+}
+
+#Register .table td img {
+    width: auto;
+    height: 35px;
+}
+
+#Register .table-striped tbody tr:nth-of-type(odd) {
+    background-color: #FFF;
+}
+
+
+#Register .NewAddressBtn {
+    text-align: right;
+    margin: 30px 0;
+  }
+  
+  #Register .NewAddressBtn a {
+    background: #349F78;
+    display: inline-block;
+    text-align: center;
+    border: none;
+    padding: 7px;
+    width: 280px;
+    border-radius: 0px;
+    text-transform: uppercase;
+    color: #FFF;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  #Register .NewAddressBtn a i {
+    font-size: 12px;
+    margin-right: 5px;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  #Register .NewAddressBtn a:hover {
+    background-color: #000;
+  }
+
+
+  .AddEducational_PopUp {
+    padding: 30px;
+    box-shadow: 2px 3px 10px #2727274d;
+}
+
+.AddEducational_PopUp .title {
+    margin-bottom: 40px;
+}
+
+.AddEducational_PopUp .title h3 {
+    font-size: 20px;
+}
+
+
+.AddEducational_PopUp .SaveButton {
+    margin-top: 30px;
+    text-align: right;
+}
+
+.AddEducational_PopUp .SaveButton a {
+  background: #349F78;
+  display: inline-block;
+  text-align: center;
+  border: none;
+  padding: 7px;
+  width: 120px;
+  border-radius: 0;
+  color: #FFF;
+  outline: none;
+  box-shadow: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.AddEducational_PopUp .SaveButton a:hover {
+  background-color: #000;
+}
+
+
+.AddExperience_PopUp {
+    padding: 30px;
+    box-shadow: 2px 3px 10px #2727274d;
+}
+
+.AddExperience_PopUp .title {
+    margin-bottom: 40px;
+}
+
+.AddExperience_PopUp .title h3 {
+    font-size: 20px;
+}
+
+
+.AddExperience_PopUp .SaveButton {
+    margin-top: 30px;
+    text-align: right;
+}
+
+.AddExperience_PopUp .SaveButton a {
+  background: #349F78;
+  display: inline-block;
+  text-align: center;
+  border: none;
+  padding: 7px;
+  width: 120px;
+  border-radius: 0;
+  color: #FFF;
+  outline: none;
+  box-shadow: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.AddExperience_PopUp .SaveButton a:hover {
+  background-color: #000;
+}
+
+
+.AddExperience_PopUp .nice-select {
+    float: none;
+    border-radius: 0;
+    height: 40px;
+    line-height: 38px;
+    border: none;
+    padding-left: 0;
+    padding-right: 0;
+    background-color: transparent !important;
+    border: none;
+    border-bottom: 1px solid #ececec;
+  }
+
+  .AddExperience_PopUp .nice-select:hover {
+    border-color: #ed1b24 !important;
+}
+  
+.AddExperience_PopUp .nice-select .list {
+    left: 0;
+    right: unset;
+    bottom: unset;
+    top: 100%;
+    border-radius: 0;
+    width: 100%;
+  }
+  
+  .AddExperience_PopUp .nice-select .option {
+    text-align: left;
+    color: #000 !important;
+    font-weight: 300 !important;
+    display: block !important;
+    margin-right: 0 !important;
+  }
+
+  .AddExperience_PopUp .nice-select .current {
+    color: #8d8d8d;
+  }
+  
+  .AddExperience_PopUp .nice-select:active,
+  .AddExperience_PopUp .nice-select.open,
+  .AddExperience_PopUp .nice-select:focus {
+    background-color: #FFF;
+  }
+  
+  .AddExperience_PopUp .nice-select .option:hover,
+  .AddExperience_PopUp .nice-select .option.focus,
+  .AddExperience_PopUp .nice-select .option.selected.focus {
+    background-color: #349F78 !important;
+    color: #fff !important;
+  }
+  
+  .AddExperience_PopUp .nice-select:hover {
+    border-color: #000;
+  }
+  
+  .AddExperience_PopUp .nice-select:after {
+    right: 12px;
+    left: unset;
+  }
+
+
+
+  @media only screen and (max-width: 600px) {
+    #Register .NewAddressBtn a {
+        width: 100%;
+        font-size: 14px;
+    }
+  }
+
+  
+
+/*****************************************/
+
+
+@media only screen and (max-width: 600px) {
+    body {
+        padding-top: 75px;
+    }
+    .navbar-brand img {
+        height: 55px;
+    }
+    .owl-nav .owl-prev {
+        right: 10px;
+    }
+    .owl-nav .owl-next {
+        left: 10px;
+    }
+    .headSection {
+        display: none;
+    }
+    .formobile {
+        display: block;
+    }
+    .navbar {
+        top: 0;
+        box-shadow :0px 3px 10px #0000001a;
+    }
+    #navbarContent {
+        height: 100vh;
+        padding-bottom: 70px;
+        overflow: scroll;
+        overflow-x: hidden;
+    }
+    .navbar-nav {
+        text-align: center;
+    }
+    .navbar .links {
+        display: none;
+    }
+    .navbar-light .navbar-nav .nav-link {
+        border: none;
+        margin: 5px 0;
+    }
+    #dropdownMenu_2 {
+        background-color: #969696;
+        box-shadow: none;
+    }
+    #dropdownMenu_2 .dropdown-item {
+        padding-left: 2.5rem;
+    }
+    .dropdown-item {
+        color: #FFF;
+    }
+
+
+
+
+    .My_Slider .slide img {
+        height: 150px;
+    }
+    .slick-dots {
+        display: none !important;
+    }
+    .contentSlider h1 {
+        margin-bottom: 10px;
+        font-size: 13px;
+    }
+    .contentSlider .stores img {
+        margin-left: 10px;
+        height: 20px;
+    }
+    
+
+
+
+
+    #NewsLine .title span {
+        font-size: 16px;
+    }
+    #NewsLine a {
+        font-size: 12px;
+    }
+    #NewsLine .newsLogo img {
+        height: 20px;
+    }
+
+
+
+
+    .registerNow h1 {
+        font-size: 20px;
+    }
+    .registerNow a {
+        width: 180px;
+        font-size: 14px;
+    }
+    .registerNow .overlay {
+        padding: 35px 30px;
+    }
+    .registerNow {
+        height: 197px;
+    }
+    .conferenceTime .title h5 {
+        font-size: 20px;
+    }
+    .conferenceTime .date span {
+        font-size: 12px;
+    }
+    .timer li {
+        font-size: 16px;
+        width: 70px;
+    }
+    .timer li span {
+        font-size: 23px;
+    }
+    .conferenceTime {
+        height: 320px;
+    }
+
+
+
+
+
+
+    #Welcome .image {
+        height: 290px;
+        margin-bottom: 20px;
+    }
+    #Welcome .Inside_Section_title h2 {
+        font-size: 20px;
+    }
+    #Welcome .Inside_Section_title h2::before {
+        width: 2rem;
+        margin-right: 0.8rem;
+        transform: translateY(-0.3rem);
+    }
+    #Welcome .title h3 {
+        font-size: 25px;
+    }
+    #Welcome .desc p {
+        font-size: 12px;
+    }
+
+
+
+
+    .Inside_Section_title h2 {
+        font-size: 24px;
+    }
+    .Inside_Section_title h2::before {
+        width: 2rem;
+        margin-right: 0.8rem;
+        transform: translateY(-0.3rem);
+    }
+    #News .viewallBtn {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+
+
+  
+    .newsItem .image {
+        height: 360px;
+    } 
+
+
+
+    #Events .viewallBtn {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .eventItem .image {
+        height: 285px;
+    }
+    .eventItem .content .title,
+    .eventItem .content .desc {
+        margin-left: 0;
+        margin: 0 10px;
+        margin-bottom: 10px;
+    }
+
+
+
+
+
+    .socialItem .icon img {
+        height: 50px;
+    }
+    .socialItem {
+        margin-bottom: 30px;
+    }
+
+
+
+    .widget_nav_menu .app-store, 
+    .widget_nav_menu .google-play {
+        height: 30px;
+    }
+    .copyright p, .language p {
+        font-size: 12px;
+    }
+    .copyright,.language {
+        text-align: center;
+    }
+
+
+
+
+
+
+
+
+    #NewsDetailsPage .imageDetails {
+        height: 320px;
+        margin-bottom: 10px;
+    }
+    #NewsDetailsPage .contentDetials .date span,
+    #NewsDetailsPage .contentDetials .desc p {
+        font-size: 12px;
+    }
+    #NewsDetailsPage .contentDetials .title h4 {
+        font-size: 20px;
+    }
+
+
+
+
+
+    #EventDetailsPage .imageDetails {
+        height: 285px;
+    }
+    #EventDetailsPage .timer {
+        text-align: center;
+    }
+
+
+
+
+
+
+    .memberItem .image {
+        height: 385px;
+    } 
+
+
+
+
+    #MembersDetailsPage .imageDetails {
+        height: 350px;
+        margin-bottom: 10px;
+    }
+    #MembersDetailsPage .contentDetials .title h4 {
+        font-size: 20px;
+    }
+    #MembersDetailsPage .contentDetials .desc p {
+        font-size: 12px;
+    }
+
+
+
+
+
+
+
+
+    #Login .Form .UserIcon {
+        display: none;
+    }
+    #Login .Inside_Section_title h2 {
+        font-size: 20px;
+    }
+    #Login .Form .ForgotPass {
+        text-align: center;
+    }
+
+
+
+
+
+
+
+    #AboutPage .image {
+        height: 290px;
+        margin-bottom: 10px;
+    }
+
+
+
+
+    #ContactPage .Form .socialMedia ul li {
+        margin-right: 10px;
+    }
+    #ContactPage .Form .socialMedia ul li a {
+    width: 30px;
+    height: 30px;
+}
+#ContactPage .Form .socialMedia ul li a i {
+    font-size: 16px;
+}
+
+}
+
+
+@media only screen and (min-width: 601px) and (max-width: 767px) {
+    body {
+        padding-top: 75px;
+    }
+    .navbar-brand img {
+        height: 55px;
+    }
+    .owl-nav .owl-next {
+        left: 50px;
+    }
+    .owl-nav .owl-prev {
+        right: 50px;
+    }
+    .headSection {
+        display: none;
+    }
+    .formobile {
+        display: block;
+    }
+    .Search_Icon {
+        right: 90px;
+    }
+    .navbar {
+        top: 0;
+        box-shadow :0px 3px 10px #0000001a;
+    }
+    #navbarContent {
+        height: 100vh;
+        padding-bottom: 70px;
+        overflow: scroll;
+        overflow-x: hidden;
+    }
+    .navbar-nav {
+        text-align: center;
+    }
+    .navbar .links {
+        display: none;
+    }
+    .navbar-light .navbar-nav .nav-link {
+        border: none;
+        margin: 5px 0;
+    }
+    #dropdownMenu_2 {
+        background-color: #969696;
+        box-shadow: none;
+    }
+    #dropdownMenu_2 .dropdown-item {
+        padding-left: 2.5rem;
+    }
+    .dropdown-item {
+        color: #FFF;
+    }
+
+
+
+
+
+
+    .My_Slider .slide img {
+        height: 270px;
+    }
+    .slick-dots {
+        bottom: 0px;
+    }
+    .contentSlider h1 {
+        margin-bottom: 10px;
+        font-size: 27px;
+    }
+    .contentSlider .stores img {
+        margin-left: 10px;
+        height: 30px;
+    }
+    
+
+
+
+
+    #NewsLine .title span {
+        font-size: 18px;
+    }
+    #NewsLine a {
+        font-size: 14px;
+    }
+    #NewsLine .newsLogo img {
+        height: 20px;
+    }
+
+
+
+
+    .registerNow h1 {
+        font-size: 20px;
+    }
+    .registerNow a {
+        width: 180px;
+        font-size: 14px;
+    }
+    .registerNow .overlay {
+        padding: 35px 30px;
+    }
+    .registerNow {
+        height: 149px;
+    }
+    .conferenceTime .title h5 {
+        font-size: 20px;
+    }
+    .conferenceTime .date span {
+        font-size: 12px;
+    }
+    .timer li {
+        font-size: 18px;
+        width: 100px;
+    }
+    .conferenceTime {
+        height: 235px;
+    }
+
+
+
+
+
+
+    #Welcome .image {
+        height: 500px;
+        margin-bottom: 20px;
+    }
+    #Welcome .Inside_Section_title h2 {
+        font-size: 20px;
+    }
+    #Welcome .Inside_Section_title h2::before {
+        width: 2rem;
+        margin-right: 0.8rem;
+        transform: translateY(-0.3rem);
+    }
+    #Welcome .title h3 {
+        font-size: 25px;
+    }
+    #Welcome .desc p {
+        font-size: 12px;
+    }
+
+
+
+
+    .Inside_Section_title h2 {
+        font-size: 24px;
+    }
+    .Inside_Section_title h2::before {
+        width: 2rem;
+        margin-right: 0.8rem;
+        transform: translateY(-0.3rem);
+    }
+    #News .viewallBtn {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+
+
+   
+    .newsItem .image {
+        height: 330px;
+    }
+    .newsItem .content .title h5 {
+        font-size: 18px;
+    }
+    .newsItem .content .date span {
+        font-size: 10px;
+    }
+    .newsItem .content .desc p {
+        font-size: 12px;
+    }
+
+
+
+
+    #Events .viewallBtn {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .eventItem .image {
+        height: 167px;
+    }
+    .eventItem .content .title,
+    .eventItem .content .desc {
+        margin-left: 0;
+        margin: 0 10px;
+        margin-bottom: 10px;
+    }
+    .eventItem .content .datetime .days span,
+    .eventItem .content .datetime .time span {
+        font-size: 12px;
+    }
+    .eventItem .content .title h5 {
+        font-size: 18px;
+        color: #000;
+        margin-bottom: 0;
+    }
+    .eventItem .content .title h5 {
+        font-size: 18px;
+    }
+    .eventItem .content .desc p {
+        font-size: 12px;
+    }
+
+
+
+
+
+    .socialItem .icon img {
+        height: 85px;
+    }
+    .socialItem {
+        margin-bottom: 30px;
+    }
+
+
+
+    .widget_nav_menu .app-store, 
+    .widget_nav_menu .google-play {
+        height: 30px;
+    }
+    .copyright p, .language p {
+        font-size: 12px;
+    }
+    
+
+
+
+
+
+
+    #NewsDetailsPage .imageDetails {
+        height: 480px;
+        margin-bottom: 10px;
+    }
+
+
+
+
+
+    #EventDetailsPage .imageDetails {
+        height: 490px;
+    }
+
+
+
+
+
+    .memberItem .image {
+        height: 305px;
+    }
+
+
+
+
+    #MembersDetailsPage .imageDetails {
+        height: 500px;
+        margin-bottom: 10px;
+    }
+    #MembersDetailsPage .contentDetials .title h4 {
+        font-size: 23px;
+    }
+
+
+
+
+
+    #Login .Form .UserIcon {
+        display: none;
+    }
+    #Login .Inside_Section_title h2 {
+        font-size: 20px;
+    }
+
+
+
+
+    #AboutPage .image {
+        height: 500px;
+        margin-bottom: 10px;
+    }
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 991px){
+    body {
+        padding-top: 75px;
+    }
+    .navbar-brand img {
+        height: 55px;
+    }
+    .owl-nav .owl-next {
+        left: 30px;
+    }
+    .owl-nav .owl-prev {
+        right: 30px;
+    }
+    .headSection {
+        display: none;
+    }
+    .formobile {
+        display: block;
+    }
+    .Search_Icon {
+        right: 100px;
+    }
+    .navbar {
+        top: 0;
+        box-shadow :0px 3px 10px #0000001a;
+    }
+    #navbarContent {
+        height: 100vh;
+        padding-bottom: 70px;
+        overflow: scroll;
+        overflow-x: hidden;
+    }
+    .navbar-nav {
+        text-align: center;
+    }
+    .navbar .links {
+        display: none;
+    }
+    .navbar-light .navbar-nav .nav-link {
+        border: none;
+        margin: 5px 0;
+    }
+    #dropdownMenu_2 {
+        background-color: #969696;
+        box-shadow: none;
+    }
+    #dropdownMenu_2 .dropdown-item {
+        padding-left: 2.5rem;
+    }
+    .dropdown-item {
+        color: #FFF;
+    }
+  
+
+
+
+
+    .My_Slider .slide img {
+        height: 285px;
+    }
+    .slick-dots {
+        bottom: 0px;
+    }
+    .contentSlider h1 {
+        margin-bottom: 10px;
+        font-size: 27px;
+    }
+    .contentSlider .stores img {
+        margin-left: 10px;
+        height: 30px;
+    }
+    
+
+
+
+
+    #NewsLine .title span {
+        font-size: 18px;
+    }
+    #NewsLine a {
+        font-size: 14px;
+    }
+    #NewsLine .newsLogo img {
+        height: 20px;
+    }
+
+
+
+
+    .registerNow h1 {
+        font-size: 20px;
+    }
+    .registerNow a {
+        width: 180px;
+        font-size: 14px;
+    }
+    .registerNow .overlay {
+        padding: 53px 30px;
+    }
+    .registerNow {
+        height: 210px;
+    }
+    .conferenceTime .title h5 {
+        font-size: 20px;
+    }
+    .conferenceTime .date span {
+        font-size: 12px;
+    }
+    .timer li {
+        font-size: 14px;
+        width: 65px;
+    }
+    .timer li span {
+        font-size: 23px;
+    }
+    .conferenceTime {
+        height: 210px;
+    }
+
+
+
+
+
+
+    #Welcome .image {
+        height: 325px;
+        margin-bottom: 20px;
+    }
+    #Welcome .Inside_Section_title h2 {
+        font-size: 20px;
+    }
+    #Welcome .Inside_Section_title h2::before {
+        width: 2rem;
+        margin-right: 0.8rem;
+        transform: translateY(-0.3rem);
+    }
+    #Welcome .title h3 {
+        font-size: 25px;
+    }
+    #Welcome .desc p {
+        font-size: 12px;
+    }
+
+
+
+
+    .Inside_Section_title h2 {
+        font-size: 24px;
+    }
+    .Inside_Section_title h2::before {
+        width: 2rem;
+        margin-right: 0.8rem;
+        transform: translateY(-0.3rem);
+    }
+
+
+
+   
+    .newsItem .image {
+        height: 270px;
+    }
+    .newsItem .content .title h5 {
+        font-size: 16px;
+    }
+    .newsItem .content .date span {
+        font-size: 9px;
+    }
+    .newsItem .content .desc p {
+        font-size: 10px;
+    }
+
+
+
+
+   
+  
+    .eventItem .image {
+        height: 229px;
+    }
+    .eventItem .content .title,
+    .eventItem .content .desc {
+        margin-left: 0;
+        margin: 0 10px;
+        margin-bottom: 10px;
+    }
+    .eventItem .content .datetime .days span,
+    .eventItem .content .datetime .time span {
+        font-size: 12px;
+    }
+    .eventItem .content .title h5 {
+        font-size: 18px;
+        color: #000;
+        margin-bottom: 0;
+    }
+    .eventItem .content .title h5 {
+        font-size: 18px;
+    }
+    .eventItem .content .desc p {
+        font-size: 12px;
+    }
+
+
+
+
+
+    .socialItem .icon img {
+        height: 75px;
+    }
+
+
+
+    .widget_nav_menu .app-store, 
+    .widget_nav_menu .google-play {
+        height: 30px;
+    }
+    .copyright p, .language p {
+        font-size: 12px;
+    }
+    .title-widget {
+        font-size: 14px;
+    }
+    .widget_nav_menu .linksList li,
+    .newsteller span,
+    .widget_nav_menu .linksList .Links ul li div {
+        font-size: 12px;
+    }
+    .newsteller .subscribeButton button {
+        font-size: 11px;
+    }
+    .widget_nav_menu .app-store, 
+    .widget_nav_menu .google-play {
+        height: 23px;
+    }
+
+
+
+
+
+
+
+    #NewsDetailsPage .imageDetails {
+        height: 314px;
+    }
+    #NewsDetailsPage .contentDetials .title h4 {
+        font-size: 23px;
+    }
+    #NewsDetailsPage .contentDetials .date span,
+    #NewsDetailsPage .contentDetials .desc p {
+        font-size: 12px;
+    }
+
+
+
+
+
+
+
+    #EventDetailsPage .imageDetails {
+        height: 314px;
+    }
+
+
+
+
+    .memberItem .image {
+        height: 267px;
+    }
+
+
+
+
+    #MembersDetailsPage .imageDetails {
+        height: 314px;
+    }
+    #MembersDetailsPage .contentDetials .title h4 {
+        font-size: 23px;
+    }
+
+
+
+
+
+    #Login .Inside_Section_title h2 {
+        font-size: 20px;
+    }
+    #Login .Form .MyLabel {
+        font-size: 13px;
+    }
+    #Login .Form .ForgotPass label {
+        font-size: 14px;
+        display: block;
+    }
+
+
+
+
+
+
+    #AboutPage .image {
+        height: 325px;
+    }
+
+
+
+
+    #ContactPage .Form .socialMedia ul li {
+        margin-right: 10px;
+    }
+    #ContactPage .Form .socialMedia ul li a {
+    width: 30px;
+    height: 30px;
+}
+#ContactPage .Form .socialMedia ul li a i {
+    font-size: 16px;
+}
+}
+
+
+@media only screen and (min-width: 992px)and (max-width: 1199px) {
+    .owl-nav .owl-next {
+        left: 45px;
+    }
+    .owl-nav .owl-prev {
+        right: 45px;
+    }
+    .navbar .links ul li {
+        margin-left: 20px;
+    } 
+  
+
+
+    .headSection .social {
+        padding: 0 10px;
+    }
+    .headSection .social ul li {
+        margin-right: 5px;
+    }
+
+
+
+  
+    .My_Slider .slide img {
+        height: 380px;
+    }
+    .contentSlider .stores img {
+        height: 55px;
+    }
+    .contentSlider {
+        width: 55%;
+    }
+    .contentSlider h1 {
+        font-size: 35px;
+    }
+
+
+    .timer li {
+        margin-right: 0px;
+        width: 105px;
+    }
+
+
+    #Welcome .image {
+        height: 443px;
+    }
+
+
+    .newsItem .image {
+        height: 370px;
+    }
+
+
+
+    .eventItem .image {
+        height: 250px;
+    }
+    .eventItem .content .datetime {
+        margin-bottom: 10px;
+    }
+    .eventItem .content .title h5 {
+        font-size: 20px;
+    }
+    .eventItem .content .desc p {
+        font-size: 12px;
+    }
+
+
+    .widget_nav_menu .app-store, 
+    .widget_nav_menu .google-play {
+        height: 33px;
+    }
+  
+
+
+
+
+    .memberItem .image {
+        height: 369px;
+    }
+
+
+
+    #MembersDetailsPage .imageDetails {
+        height: 428px;
+    }
+
+
+
+
+    #AboutPage .image {
+        height: 443px;
+    }
+}
+
+
+
+
